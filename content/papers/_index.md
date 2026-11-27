@@ -81,8 +81,14 @@ R. Alomairy, **J. Zou**. "Accelerated learning of machine learning force fields 
 
 ## Talks
 
+**"Stein kernelized molecular dynamics for enhanced sampling and active learning."**  
+12th International Conference on Multiscale Materials Modeling (MMM12). November 2026. Jeju, Korea.  
+
+**"Derivative-Informed Dimension Reduction of SDEs: A Path-Space Sensitivity Approach."**  
+IESC Workshop on Mathematical and Computational Foundations of Digital Twins. November 2026. Cargèse, France.  
+
 **"Dimension reduction on Hilbert spaces of drift functions of SDEs for the uncertainty quantification of path-space observables."**  
-SIAM Conference on Uncertainty Quantification (SIAM UQ). March 2026. Minneapolis, Minnesota.
+SIAM Conference on Uncertainty Quantification (SIAM UQ). March 2026. Minneapolis, Minnesota.  
 
 **"Goal-oriented learning of stochastic dynamical systems using error bounds on path-space observables."**  
 SIAM Conference on Applications of Dynamical Systems (SIAM DS). May 2025. Denver, Colorado. 

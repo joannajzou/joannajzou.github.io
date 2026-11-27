@@ -1,7 +1,5 @@
 +++
 title = 'News'
-date = 2025-10-23T15:44:54-04:00
-draft = true
 +++
 
 <!-- https://v1.heroicons.com/ -->
