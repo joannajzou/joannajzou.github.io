@@ -6,7 +6,7 @@ title = 'News'
 
 | <div style="width:5px"></div> | <div style="width:100px"></div> |            |
 | ----- | ----------- | -----------|
-| {{< icon "document-text" >}} | **Dec 2026** | <span style="color:orange">Upcoming!</span> Our paper "[Stein kernelized molecular dynamics for active learning of interatomic potentials](https://arxiv.org/abs/2606.04100)" was accepted to NeurIPS 2026, to be presented in Atlanta, Georgia.  |
+| {{< icon "document-text" >}} | **Dec 2026** | Our paper "[Stein kernelized molecular dynamics for active learning of interatomic potentials](https://arxiv.org/abs/2606.04100)" was accepted to NeurIPS 2026, to be presented in Atlanta, Georgia.  |
 | {{< icon "microphone" >}} | **Nov 2026** | I gave a talk on "Stein kernelized molecular dynamics for active learning of interatomic potentials" at [Multiscale Materials Modeling (MMM12)](https://www.mmm12.org/) in Jeju, Korea.  |
 | {{< icon "microphone" >}} | **Nov 2026** | I gave a talk on "Derivative-informed dimension reduction for the uncertainty quantification of path statistics of SDEs" at the [IESC Mathematical and Computational Foundations of Digital Twins Workshop](https://digital-twins.sciencesconf.org/) in Corsica, France.  |
 | {{< icon "document-text" >}} | **May 2026** | Our preprint of "[Stein kernelized molecular dynamics for active learning of interatomic potentials](https://arxiv.org/abs/2606.04100)" is now on ArXiv. |
